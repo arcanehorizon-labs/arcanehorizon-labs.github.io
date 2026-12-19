@@ -6,13 +6,15 @@ Static HTML/CSS, no external scripts, site-added cookies, trackers, forms, paid 
 
 - `/` studio homepage
 - `/app-ads.txt` studio-wide AdMob declaration (owner-supplied)
-- `/nullstep/privacy.html` NULL STEP v1.5
+- `/nullstep/privacy.html` NULL STEP v1.5 (current policy)
+- `/nullstep/privacy-monetized-draft.html` future monetized-release policy draft (not effective; not approved for publication)
 - `/orbitsalvager/privacy.html` Orbit Salvager v1.0
 - `/support/` and `/privacy/`
 
 ## Policy provenance and publication gates
 
 - NULL STEP v1.5: [source policy](https://github.com/arcanehorizon-labs/NullStep/blob/a766d1fe1f526bf81857b8fcf9f20f0c1c371337/docs/store/PRIVACY_POLICY.md) (source ref `a766d1fe1f526bf81857b8fcf9f20f0c1c371337`).
+- NULL STEP monetized policy is a review draft. It does not apply to the distributed v1.5 and must not be entered into Play Console until checked against the exact signed release artifact and production configuration, given its release version/effective date, and approved for publication.
 - Orbit Salvager v1.0: [source policy](https://github.com/arcanehorizon-labs/OrbitSalvager/blob/9f3e27813a036ebe81cf6bf9921110fa55896088/docs/store/PRIVACY_POLICY.md) (source ref `9f3e27813a036ebe81cf6bf9921110fa55896088`).
 
 Orbit Salvager's source policy contains a placeholder; used the studio address from the NULL STEP policy, subject to owner confirming it is monitored. Internal publication instructions removed from rendered Orbit policy. Preserve version scope; do not claim these policies cover later monetized releases. Verify exact currently distributed artifacts and applicable policies before assigning Play privacy URLs, particularly Orbit Salvager (source policy only covers 1.0). NULL STEP MON-13 must update policy before monetized distribution. No other game privacy policies migrated by this change.
